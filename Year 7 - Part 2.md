@@ -30,14 +30,25 @@ A list of all All Elite Wrestling "kayfabe" content from the seventh year of the
 |**342**|**Dynamite 342**||[**TBS**](https://www.tbs.com/shows/all-elite-wrestling-dynamite/season-8/episode-16/april-22-2026) • [**HC**](https://play.hbomax.com/event/03e6aeb9-0f6c-5a98-aef1-fd5380e410a5)|
 |**343**|**ROH on Honor Club 163**||[**HC**](https://www.watchroh.com/player/28817/stream)|
 |**344**|**Collision 142: Playoff Palooza**||[**TNT**](https://www.tntdrama.com/shows/all-elite-wrestling-collision/season-4/episode-18/collision-playoff-palooza-2026) • [**HC**](https://play.hbomax.com/event/a7135aec-d786-5431-9bd8-53add2308b5a)|
-|345|We Wore Mics During Our Entrance! ^[1]|[BTE](http://youtu.be/vAJmjCodwKE)||
-|346|What Da Dog Doin?! ^[1]|[BTE](http://youtu.be/lWcBH8tf484)||
-|347|Watch BTE 200 With The Young Bucks ^[1]|[BTE](http://youtu.be/1qapdQeRQns)||
-|**---**|**Dynamite 343**||[**HBO**](https://play.hbomax.com/event/83fde7b7-902d-5578-a0d1-af941ef82763)|
-|**---**|**Collision 143**||[**HBO**](https://play.hbomax.com/event/e8068b49-a84d-5b19-8015-e008b129f2a1)|
-|**---**|**Dynamite 344**||[**HBO**](https://play.hbomax.com/event/365753f0-f272-5260-8c27-16e32bb65415)|
-|**---**|**Collision 144**||[**HBO**](https://play.hbomax.com/event/ce4d463f-268a-56ab-aa2b-a4b7f41fd8ae)|
-|**---**|**Collision 145: Fairway to Hell**||[**HBO**](https://play.hbomax.com/event/4b5de11b-793c-5ec7-ab3f-8c4ff35b7468)|
+|345|Darby Allin visits Travis Pastrana at Pastranaland|[AEW](https://www.youtube.com/watch?v=lpMP1TNXXuc&feature=youtu.be)||
+|346|We Wore Mics During Our Entrance! ^[1]|[BTE](http://youtu.be/vAJmjCodwKE)||
+|347|What Da Dog Doin?! ^[1]|[BTE](http://youtu.be/lWcBH8tf484)||
+|348|Watch BTE 200 With The Young Bucks ^[1]|[BTE](http://youtu.be/1qapdQeRQns)||
+|**349**|**Dynamite 343**||[**HBO**](https://play.hbomax.com/event/83fde7b7-902d-5578-a0d1-af941ef82763)|
+|**350**|**ROH on Honor Club 164**||[**HC**]()|
+|**351**|**Collision 143**||[**HBO**](https://play.hbomax.com/event/e8068b49-a84d-5b19-8015-e008b129f2a1)|
+|352|Tony Khan previews an EPIC week of All Elite Wrestling|[AEW](https://www.youtube.com/watch?v=3lduayOXEkM)||
+|**353**|**Dynamite 344**||[**HBO**](https://play.hbomax.com/event/365753f0-f272-5260-8c27-16e32bb65415)|
+|**354**|**Collision 144**||[**HBO**](https://play.hbomax.com/event/ce4d463f-268a-56ab-aa2b-a4b7f41fd8ae)|
+|**355**|**ROH on Honor Club 165**||[**HC**]()|
+|356|Tony Khan previews AEW Collision: Fairway to Hell TONIGHT! |[AEW](https://www.youtube.com/watch?v=ACGV7WdKRj0)||
+|**357**|**Collision 145: Fairway to Hell**||[**HBO**](https://play.hbomax.com/event/4b5de11b-793c-5ec7-ab3f-8c4ff35b7468)|
+|358|“It’s a New Day” Watchalong |[BTE](https://www.youtube.com/watch?v=LhzW0-BNJGc)|
+|**359**|**ROH YouTube Special Episode #7**||[**HC**]()|
+|360|Vlog 461: It’s over… my wife found out |[SG](https://www.youtube.com/watch?v=x_7cp0pMqvA)||
+|361|NEW BTE Mailbag |[BTE](https://www.youtube.com/watch?v=rIY70O_4Ags)||
+|362|Close Up w/ Renee Paquette: The Conglomeration |[AEW](https://www.youtube.com/watch?v=XqV9yf90OvA)||
+|**363**|**Dynamite 345**||[**HBO**]()|
 
 # Key
 
